@@ -1,0 +1,13 @@
+# windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macos
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+*.swp
+*~
